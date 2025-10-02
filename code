@@ -1,0 +1,50 @@
+class car():
+    def __init__(self, brand, year):
+        self.brand = brand
+        self.year = year
+        
+    def drive(self):
+        print ("Mašīna "+ self.brand, "brauc!")
+        
+car1 = car("MINI Cooper", 1959)
+car1.drive()
+
+
+car2 = car("smart fortwo", 2002)
+car2.drive()
+
+car3 = car("Ford", 2013)
+
+for x in [car1, car2, car3]:
+    print(x.drive())
+        
+        
+class Person():
+    def __init__(self, name, age):
+        self.name = name
+        self.age = age
+    def kira(self):
+        print("Sveiks, " + self.name, ", tev ir " + self.age, " gadi!")
+
+p1 = Person("Kira", "17")
+p1.kira()
+
+
+class animal():
+    def __init__(self, name):
+        self.name = name
+    
+    def make_sound(self):
+        super().self
+        print ("vau vau!")
+    
+class dog():
+    def __init__(self,name,species):
+        self.name = name
+        self.species = species
+        
+    def make_sound(self):
+        print(f"Vau Vau saka {self.name}")
+    
+a1 = dog("dog", "dog")
+a1.make_sound()
